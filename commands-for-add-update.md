@@ -1,3 +1,5 @@
+## adding fresh new code/plugin
+
 ```
 #!/bin/bash
 
@@ -18,6 +20,9 @@ gh pr create -B main -t "Bundle Add: favorite-animal" -b "bundle info/docs"
 
 git checkout main
 ```
+-> https://github.com/trepmal/cautious-barnacle/pull/2
+
+## update existing code 
 
 ```
 #!/bin/bash
@@ -44,3 +49,4 @@ gh pr create -B main -t "Bundle Update: favorite-animal" -b "bundle info/docs"
 
 git checkout main
 ```
+-> https://github.com/trepmal/cautious-barnacle/pull/3
