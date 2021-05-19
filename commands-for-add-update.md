@@ -6,7 +6,7 @@ cd cautious-barnacle
 
 git checkout -b add/favorite-animal
 
-# faux add
+# add
 mkdir plugins/favorite-animal
 echo 'giraffe' > plugins/favorite-animal/index.txt
 git add plugins/favorite-animal
@@ -28,11 +28,11 @@ cd cautious-barnacle
 
 git checkout -b update/favorite-animal-v2
 
-#remove
+# remove
 git rm -r plugins/favorite-animal
 git commit -m "remove existing favorite-animal plugin"
 
-# faux update
+# update
 mkdir plugins/favorite-animal
 echo 'platypus' > plugins/favorite-animal/index.txt
 git add plugins/favorite-animal
